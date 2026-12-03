@@ -6,6 +6,7 @@ print do validator.w3.org/nu:
 resumo:
 criacao da pagina inicial sobre jogos de tabuleiro usando html semantico com header, nav, main, section, article, aside e footer. adicao de quatro jogos em destaque com imagens
 e legendas, tabela comparativa acessivel, lista de dicas para iniciantes e formulario de contato. estilizacao basica com css externo, validacao sem erros no w3c e publicacao no github pages.
+
 atividade 3 (catalogo dinamico em json):
 adicao da pagina catalogo.html e do arquivo dados.json carregado via fetch com async/await. implementacao de renderizacao segura usando template e textContent, busca por texto, filtro dinamico por categoria, filtro de jogos cooperativos, ordenacao, resumo calculado com reduce e favoritos salvos no localStorage.
 
