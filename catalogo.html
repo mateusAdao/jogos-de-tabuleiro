@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Jogos | Jogos de Tabuleiro</title>
+    <meta name="description" content="Catálogo dinâmico de jogos de tabuleiro com filtros por categoria, busca por nome ou mecânica, ordenação e favoritos.">
+    <link rel="canonical" href="https://mateusadao.github.io/jogos-de-tabuleiro/catalogo.html">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="catalogo.js" defer></script>
+</head>
+<body>
+    <a class="pular" href="#conteudo-catalogo">Pular para o conteúdo</a>
+    <header>
+        <h1>Jogos de Tabuleiro</h1>
+        <nav aria-label="Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo-catalogo">
+        <section aria-labelledby="t-catalogo">
+            <h2 id="t-catalogo">Catálogo de Jogos</h2>
+            <p>Pesquise por nome ou mecânica, filtre por categoria e salve seus jogos favoritos.</p>
+
+            <form id="filtros" class="painel-filtros">
+                <div>
+                    <label for="busca">Buscar jogo ou mecânica</label>
+                    <input id="busca" name="busca" type="search" placeholder="Ex: Catan, dados, blefe...">
+                </div>
+
+                <div>
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" name="categoria">
+                        <option value="">Todas</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="ordem">Ordenar por</label>
+                    <select id="ordem" name="ordem">
+                        <option value="nome">Nome (A-Z)</option>
+                        <option value="duracao">Menor duração</option>
+                        <option value="preco">Menor preço</option>
+                    </select>
+                </div>
+
+                <div class="opcao-check">
+                    <label>
+                        <input type="checkbox" name="soCooperativos">
+                        Apenas cooperativos
+                    </label>
+                </div>
+            </form>
+
+            <p id="resumo" aria-live="polite">Carregando catálogo...</p>
+            <p id="mensagem-vazia" hidden>Nenhum jogo encontrado com os filtros selecionados.</p>
+
+            <ul id="lista-jogos" class="grade-catalogo"></ul>
+
+            <template id="tpl-jogo">
+                <li class="cartao-jogo">
+                    <h3 class="nome"></h3>
+                    <p class="info-principal"></p>
+                    <p class="detalhes"></p>
+                    <p class="mecanicas"></p>
+                    <button type="button" class="btn-fav" aria-pressed="false">Favoritar</button>
+                </li>
+            </template>
+        </section>
+    </main>
+
+    <footer>
+        <address>
+            <a href="https://github.com/mateusAdao">github.com/mateusAdao</a>
+        </address>
+        <p><small>Linguagem de Script para Web IFTM</small></p>
+    </footer>
+</body>
+</html>

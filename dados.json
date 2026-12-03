@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nome": "Dungeons & Dragons",
+    "categoria": "RPG",
+    "duracaoMin": 180,
+    "precoMedio": 280.00,
+    "cooperativo": true,
+    "mecanicas": ["interpretação", "rolagem de dados", "narrativa"],
+    "jogadores": { "min": 3, "max": 6 }
+  },
+  {
+    "id": 2,
+    "nome": "War",
+    "categoria": "Estratégia",
+    "duracaoMin": 120,
+    "precoMedio": 130.00,
+    "cooperativo": false,
+    "mecanicas": ["conquista de território", "dados", "objetivo secreto"],
+    "jogadores": { "min": 3, "max": 6 }
+  },
+  {
+    "id": 3,
+    "nome": "Banco Imobiliário",
+    "categoria": "Negociação",
+    "duracaoMin": 90,
+    "precoMedio": 110.00,
+    "cooperativo": false,
+    "mecanicas": ["leilão", "gestão de dinheiro", "rolar e mover"],
+    "jogadores": { "min": 2, "max": 6 }
+  },
+  {
+    "id": 4,
+    "nome": "Xadrez",
+    "categoria": "Abstrato",
+    "duracaoMin": 45,
+    "precoMedio": 70.00,
+    "cooperativo": false,
+    "mecanicas": ["movimento em grade", "captura", "raciocínio lógico"],
+    "jogadores": { "min": 2, "max": 2 }
+  },
+  {
+    "id": 5,
+    "nome": "Catan",
+    "categoria": "Estratégia",
+    "duracaoMin": 75,
+    "precoMedio": 260.00,
+    "cooperativo": false,
+    "mecanicas": ["negociação", "gestão de recursos", "tabuleiro modular"],
+    "jogadores": { "min": 3, "max": 4 }
+  },
+  {
+    "id": 6,
+    "nome": "Ticket to Ride",
+    "categoria": "Família",
+    "duracaoMin": 60,
+    "precoMedio": 290.00,
+    "cooperativo": false,
+    "mecanicas": ["colecionar cartas", "construção de rotas"],
+    "jogadores": { "min": 2, "max": 5 }
+  },
+  {
+    "id": 7,
+    "nome": "Pandemic",
+    "categoria": "Cooperativo",
+    "duracaoMin": 45,
+    "precoMedio": 240.00,
+    "cooperativo": true,
+    "mecanicas": ["gestão de mão", "poderes variáveis", "trabalho em equipe"],
+    "jogadores": { "min": 2, "max": 4 }
+  },
+  {
+    "id": 8,
+    "nome": "Dixit",
+    "categoria": "Festa",
+    "duracaoMin": 30,
+    "precoMedio": 210.00,
+    "cooperativo": false,
+    "mecanicas": ["dedução", "votação", "narração de histórias"],
+    "jogadores": { "min": 3, "max": 8 }
+  },
+  {
+    "id": 9,
+    "nome": "Carcassonne",
+    "categoria": "Família",
+    "duracaoMin": 40,
+    "precoMedio": 190.00,
+    "cooperativo": false,
+    "mecanicas": ["alocação de peças", "controle de área"],
+    "jogadores": { "min": 2, "max": 5 }
+  },
+  {
+    "id": 10,
+    "nome": "Zombicide",
+    "categoria": "Cooperativo",
+    "duracaoMin": 90,
+    "precoMedio": 550.00,
+    "cooperativo": true,
+    "mecanicas": ["miniaturas", "rolagem de dados", "cenários"],
+    "jogadores": { "min": 1, "max": 6 }
+  },
+  {
+    "id": 11,
+    "nome": "Coup",
+    "categoria": "Festa",
+    "duracaoMin": 15,
+    "precoMedio": 65.00,
+    "cooperativo": false,
+    "mecanicas": ["blefe", "eliminação de jogadores", "dedução"],
+    "jogadores": { "min": 2, "max": 6 }
+  },
+  {
+    "id": 12,
+    "nome": "Azul",
+    "categoria": "Abstrato",
+    "duracaoMin": 35,
+    "precoMedio": 250.00,
+    "cooperativo": false,
+    "mecanicas": ["seleção de peças", "construção de padrões"],
+    "jogadores": { "min": 2, "max": 4 }
+  }
+]
